@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion QA"
+  short_description: "Проверка кадров и исправление рендера Shorts"
+  default_prompt: "Проверь ролик через $motion-qa, исправь дефекты и повтори рендер."

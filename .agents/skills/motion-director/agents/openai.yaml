@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Director"
+  short_description: "Раскадровка и сборка Shorts после согласования"
+  default_prompt: "Используй $motion-director для раскадровки сценария. Жди моего «ок» перед сборкой."
