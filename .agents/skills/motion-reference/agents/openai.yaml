@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Reference"
+  short_description: "Разбор видео и изображений из ref/ по кадрам"
+  default_prompt: "Разбери референс из ref/ через $motion-reference и сохрани карточку рядом с исходником."
