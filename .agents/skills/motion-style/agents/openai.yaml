@@ -1,4 +1,4 @@
 interface:
   display_name: "Motion Style"
-  short_description: "Анимация и кинетический текст для Shorts"
+  short_description: "Анимация и кинетический текст для видео"
   default_prompt: "Примени $motion-style к движению камеры, титрам и переходам ролика."
