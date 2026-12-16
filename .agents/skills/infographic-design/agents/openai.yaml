@@ -1,0 +1,4 @@
+interface:
+  display_name: "Infographic Design"
+  short_description: "Читаемые диаграммы, карты и схемы для видео"
+  default_prompt: "Подготовь инфографику по моим данным через $infographic-design."
