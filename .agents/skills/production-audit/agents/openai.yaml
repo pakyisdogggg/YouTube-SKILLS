@@ -1,0 +1,4 @@
+interface:
+  display_name: "Production Audit"
+  short_description: "Проверка результата и подтверждение выполненных этапов"
+  default_prompt: "Проверь итоговый файл и отчёт о работе через $production-audit."
